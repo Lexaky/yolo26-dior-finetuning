@@ -1,0 +1,26 @@
+path: ./dior_yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Airplane
+  1: Airport
+  2: Baseball field
+  3: Basketball court
+  4: Bridge
+  5: Chimney
+  6: Dam
+  7: Expressway service area
+  8: Expressway toll station
+  9: Golf course
+  10: Ground track field
+  11: Harbor
+  12: Overpass
+  13: Ship
+  14: Stadium
+  15: Storage tank
+  16: Tennis court
+  17: Train station
+  18: Vehicle
+  19: Wind mill

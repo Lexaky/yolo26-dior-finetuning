@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/
+runs_03b/
+dior_yolo/
+*.onnx
+*.torchscript
+*.avi
+*.mp4
+default_copy.yaml
